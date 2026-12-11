@@ -1,0 +1,22 @@
+{
+ "mir-P-a16k-r4-ef": {
+  "sum_kl": 0.10508213751709791,
+  "bits_layer": 16000.0,
+  "airtime_units": 34816.0
+ },
+ "mir-P-a18k-r4-ef": {
+  "sum_kl": 0.07120366586015409,
+  "bits_layer": 18048.0,
+  "airtime_units": 39168.0
+ },
+ "mir-P-a20k-r4-ef": {
+  "sum_kl": 0.050314882847636994,
+  "bits_layer": 19968.0,
+  "airtime_units": 43392.0
+ },
+ "mir-P-a20k-ef": {
+  "sum_kl": 0.042490961159637346,
+  "bits_layer": 19968.0,
+  "airtime_units": 19968.0
+ }
+}

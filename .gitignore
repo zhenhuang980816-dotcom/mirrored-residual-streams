@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+/runs/
+/work/
+/data/
+/raw/
+/weights/
+/figures/
+/paper_numbers.json

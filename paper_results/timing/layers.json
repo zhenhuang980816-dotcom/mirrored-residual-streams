@@ -1,0 +1,62 @@
+{
+  "gpu": "Tesla V100-SXM2-32GB",
+  "torch": "2.9.1+cu126",
+  "unit": "microseconds per call",
+  "checks": {
+    "attn_prefill_vs_module_maxabs": 0.0,
+    "attn_decode_vs_prefill_maxabs": 2.384185791015625E-7,
+    "gate_index_equal": true,
+    "ffn_vs_expert_ffn_maxabs": 0.0
+  },
+  "items": [
+    {
+      "name": "attention decode",
+      "eager_us": 583.4393692016602,
+      "B": 1,
+      "kv_len": 512,
+      "flops": 37756928,
+      "weight_bytes": 33554432,
+      "kv_bytes": 4202496,
+      "graph_us": 205.9212875366211
+    },
+    {
+      "name": "attention prefill 512",
+      "eager_us": 636.3647842407227,
+      "B": 1,
+      "flops": 18253611008,
+      "graph_us": 621.9161605834961
+    },
+    {
+      "name": "gate",
+      "eager_us": 146.5497589111328,
+      "n_tokens": 1,
+      "flops": 262144,
+      "weight_bytes": 262144,
+      "graph_us": 32.128000259399414
+    },
+    {
+      "name": "gate",
+      "eager_us": 152.44799613952637,
+      "n_tokens": 512,
+      "flops": 134217728,
+      "weight_bytes": 262144,
+      "graph_us": 83.68639945983887
+    },
+    {
+      "name": "expert FFN (one expert)",
+      "eager_us": 63.13471794128418,
+      "n_tokens": 1,
+      "flops": 12582912,
+      "weight_bytes": 12582912,
+      "graph_us": 26.398720741271973
+    },
+    {
+      "name": "expert FFN (one expert)",
+      "eager_us": 71.70559883117676,
+      "n_tokens": 64,
+      "flops": 805306368,
+      "weight_bytes": 12582912,
+      "graph_us": 46.40255928039551
+    }
+  ]
+}

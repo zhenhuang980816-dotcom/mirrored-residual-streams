@@ -1,0 +1,10 @@
+{
+ "heap_ms_median": 0.29445404652506113,
+ "heap_ms_max": 1.1443269904702902,
+ "linear_ms_median": 3.7724609719589353,
+ "n_moves_heap": 192,
+ "n_moves_linear": 192,
+ "n_hops": 32,
+ "same_end": true,
+ "reps": 300
+}

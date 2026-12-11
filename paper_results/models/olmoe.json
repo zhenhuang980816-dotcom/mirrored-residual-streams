@@ -1,0 +1,17 @@
+{
+ "config": {
+  "num_hidden_layers": 16,
+  "hidden_size": 2048,
+  "num_experts_per_tok": 8,
+  "num_experts": 64,
+  "vocab_size": 50304,
+  "intermediate_size": 1024
+ },
+ "params": {
+  "total": 6919161856,
+  "experts": 6442450944,
+  "routers": 2097152,
+  "device": 474613760,
+  "n_tensors": 3219
+ }
+}

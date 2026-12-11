@@ -1,0 +1,60 @@
+{
+ "cond": "M-pq512-Dq",
+ "spec": {
+  "s1": "M",
+  "fam": "pq512",
+  "down": "Dq"
+ },
+ "bench": "hellaswag",
+ "numerics": "A",
+ "n_items": 500,
+ "vec_bits": null,
+ "bits_token_layer": null,
+ "bits_token_layer_broadcast": null,
+ "s1_up_down_bits": [
+  512,
+  512
+ ],
+ "s1": {
+  "hops": 32
+ },
+ "codec_files": {
+  "../calib_s1/L0_xp.pt": "1e01ea8931fd71840b975d9e8d2bfba05da348ff0fd12d2d56f32a2cf35bd7dd",
+  "../calib_s1/L0_m.pt": "d923d2fe0a5af895f596aa3cf3ecdfa762648573c2d94cbb343ba8cef1f1a5cf",
+  "../calib_s1/L1_xp.pt": "23519f4bdf55965addba01db5a2c2ce0dfbd3852e65060f92dec9f4fcc849e94",
+  "../calib_s1/L1_m.pt": "a744951f2ae2b1177eab440a30ea339b0f153341c82951b971998e55f72b3f7f",
+  "../calib_s1/L2_xp.pt": "efdd48298f7be353a786d4319ee3bf867250eb3d29f09042ad79f33cefd105d6",
+  "../calib_s1/L2_m.pt": "c735fd24802bfd918b1280dae274d45178c8a14a8bd40cc02867e3a28951207f",
+  "../calib_s1/L3_xp.pt": "3f6e1e8e8da9255c0e58b88b70fef823083cec4175c51fc4bcc0350be9fcfbcc",
+  "../calib_s1/L3_m.pt": "72344e07869151e083c86a59b32237608598d040feffbcb324bb9c43a004accd",
+  "../calib_s1/L4_xp.pt": "d52ac087194495faaae591fd6f4827f9c885b2c1cb0279eed787846993505b31",
+  "../calib_s1/L4_m.pt": "a8f37614d10360bb1cbb2d0d0696162aae7d31948071ddffcc52f95f68eae54c",
+  "../calib_s1/L5_xp.pt": "3d44835ddc97701d7c07a26f3e2e19315123fbb2b42dd18eaa44c6ed5969bbd5",
+  "../calib_s1/L5_m.pt": "934688877c967596e8dfee3821a32cdfee8aece3736985cbc5fd2f6c0c6d9c51",
+  "../calib_s1/L6_xp.pt": "46b06c5e1199b039b70a9805352d34b6ec44474e96d052a554a661d1e8a26919",
+  "../calib_s1/L6_m.pt": "9d8058b90e91f8c4af18a2d3061d1b1dbd87f43dd8bb38c3fb27d77e8c327274",
+  "../calib_s1/L7_xp.pt": "095f33edff4a5be48eb47950c19773df5441ae735ab755d36aca2e64d10412a6",
+  "../calib_s1/L7_m.pt": "8d79c7644ba85792aa5cd25ab68ad64ce34002d13cb4464605b4a1ee82bc9976",
+  "../calib_s1/L8_xp.pt": "8a6513c96feda036b6364263ee5db854d9523238f7c3756fe02c38d1244251e4",
+  "../calib_s1/L8_m.pt": "0ebd4092ad56421218aaee79bb9ce55093031c7b0992c80cdaed757d2718e949",
+  "../calib_s1/L9_xp.pt": "30f67419c020e95fc83e69e4d495cdfb934e8a42f8f711aeb7b0617440e2f722",
+  "../calib_s1/L9_m.pt": "526373a9f486dda9b956022164b21bffad7b92519169ce46c395cc16d1c6a0ec",
+  "../calib_s1/L10_xp.pt": "35b6a95e470f36bf1b9007fc72a23877e223134f89c677616cddb17e97bb0729",
+  "../calib_s1/L10_m.pt": "2203eda20163862ff045dabb2d41bb6624b770582ca4cafa8f79bd9589a27d48",
+  "../calib_s1/L11_xp.pt": "ee3452f54951142f9daeb14486de4024a13dc676f2c38b253818e869ec2c54dd",
+  "../calib_s1/L11_m.pt": "89155ad4ec08eb7508c9e9c4f55920c5be791039b6b2a55c6620e85492cb384d",
+  "../calib_s1/L12_xp.pt": "9a8cf5a1d728289b23b52f0beea2d9dddea3b56af77844ba8610b76f29bd3911",
+  "../calib_s1/L12_m.pt": "7586431d8e946812a59dd1357b36407f21085503db112516abd9e2782104b547",
+  "../calib_s1/L13_xp.pt": "bf0d2f9ec95f395b3205ba64a0d3df1d427c3d6b0ba1cb796b8271fc12808492",
+  "../calib_s1/L13_m.pt": "778c63e6fc32aa5c2e394296842216c54a52914be83f12b4074db0c1c05ba910",
+  "../calib_s1/L14_xp.pt": "bd40e3915028d8fc02ae74e2dca85734efd14cad8d0398bb6002448d7b20571b",
+  "../calib_s1/L14_m.pt": "30ff8ca40e8a09bc9203b0b0b4ea967683672de164453750ceb256987e2a4317",
+  "../calib_s1/L15_xp.pt": "836b3f9a837347114edab4f2d010acd8cbab87875de3e9745c5842769dc5b52e",
+  "../calib_s1/L15_m.pt": "abc059073b5c5391de4cdad725d96fa692e37db1afca4c61b266665efb5f2564"
+ },
+ "setup_s": 2.4560017585754395,
+ "run_s": 21.797942638397217,
+ "nonfinite": 0,
+ "limit": 0,
+ "max_mem_gb": 14.558129787445068
+}

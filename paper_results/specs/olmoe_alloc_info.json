@@ -1,0 +1,87 @@
+{
+ "mir-GH-a12k": {
+  "sum_kl": 0.513646254562013,
+  "bits_layer": 12032.0,
+  "airtime_units": 12032.0
+ },
+ "mir-GH-a14k": {
+  "sum_kl": 0.26330076100699934,
+  "bits_layer": 13952.0,
+  "airtime_units": 13952.0
+ },
+ "mir-GH-a16k": {
+  "sum_kl": 0.1483318176024327,
+  "bits_layer": 16000.0,
+  "airtime_units": 16000.0
+ },
+ "mir-GH-a18k": {
+  "sum_kl": 0.09344539414768557,
+  "bits_layer": 18048.0,
+  "airtime_units": 18048.0
+ },
+ "mir-GH-a20k": {
+  "sum_kl": 0.06454265473876211,
+  "bits_layer": 19968.0,
+  "airtime_units": 19968.0
+ },
+ "mem-GH-a14k": {
+  "sum_kl": 0.36526581432373245,
+  "bits_layer": 13952.0,
+  "airtime_units": 13952.0
+ },
+ "mem-GH-a16k": {
+  "sum_kl": 0.19926430480877536,
+  "bits_layer": 16000.0,
+  "airtime_units": 16000.0
+ },
+ "mem-GH-a18k": {
+  "sum_kl": 0.11519638924165729,
+  "bits_layer": 18048.0,
+  "airtime_units": 18048.0
+ },
+ "mem-GH-a20k": {
+  "sum_kl": 0.07667482354603336,
+  "bits_layer": 19968.0,
+  "airtime_units": 19968.0
+ },
+ "mir-G-a14k": {
+  "sum_kl": 0.37381006546639833,
+  "bits_layer": 13952.0,
+  "airtime_units": 13952.0
+ },
+ "mir-G-a16k": {
+  "sum_kl": 0.22124098865015482,
+  "bits_layer": 16000.0,
+  "airtime_units": 16000.0
+ },
+ "mir-G-a18k": {
+  "sum_kl": 0.1318733964101942,
+  "bits_layer": 18048.0,
+  "airtime_units": 18048.0
+ },
+ "mem-G-a16k": {
+  "sum_kl": 0.293897056528009,
+  "bits_layer": 16000.0,
+  "airtime_units": 16000.0
+ },
+ "mem-G-a18k": {
+  "sum_kl": 0.1648779718145461,
+  "bits_layer": 18048.0,
+  "airtime_units": 18048.0
+ },
+ "mir-GH-a14k-r4": {
+  "sum_kl": 0.29626023785778166,
+  "bits_layer": 13952.0,
+  "airtime_units": 31616.0
+ },
+ "mir-GH-a16k-r4": {
+  "sum_kl": 0.17977301704926202,
+  "bits_layer": 16000.0,
+  "airtime_units": 35200.0
+ },
+ "mir-GH-a18k-r4": {
+  "sum_kl": 0.1131291713131425,
+  "bits_layer": 18048.0,
+  "airtime_units": 39936.0
+ }
+}

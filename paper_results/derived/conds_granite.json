@@ -1,0 +1,602 @@
+{
+ "mem-G4-16": {
+  "bits": 31088.0,
+  "family": "uplink only",
+  "mmlu": 43.8,
+  "arc": 43.0,
+  "hellaswag": 68.0,
+  "dbar": -6.033333333333334,
+  "akl": 0.6599257989715801,
+  "agree": 72.89999999999999
+ },
+ "mem-G4-4": {
+  "bits": 12848.0,
+  "family": "group int (memoryless)",
+  "mmlu": 40.300000000000004,
+  "arc": 42.6,
+  "hellaswag": 65.60000000000001,
+  "dbar": -8.133333333333333,
+  "akl": 0.8151581742117084,
+  "agree": 67.66666666666667
+ },
+ "mem-G4-5": {
+  "bits": 14384.0,
+  "family": "group int (memoryless)",
+  "mmlu": 44.6,
+  "arc": 42.199999999999996,
+  "hellaswag": 66.60000000000001,
+  "dbar": -6.5,
+  "akl": 0.665111975323727,
+  "agree": 71.7
+ },
+ "mem-G4-8": {
+  "bits": 18992.0,
+  "family": "group int (memoryless)",
+  "mmlu": 42.199999999999996,
+  "arc": 45.4,
+  "hellaswag": 67.60000000000001,
+  "dbar": -5.8999999999999995,
+  "akl": 0.6936150079064874,
+  "agree": 72.33333333333333
+ },
+ "mem-G5-5": {
+  "bits": 15920.0,
+  "family": "group int (memoryless)",
+  "mmlu": 48.0,
+  "arc": 47.8,
+  "hellaswag": 74.0,
+  "dbar": -1.0333333333333334,
+  "akl": 0.1584703417740151,
+  "agree": 85.56666666666666
+ },
+ "mem-G6-6": {
+  "bits": 18992.0,
+  "family": "group int (memoryless)",
+  "mmlu": 46.300000000000004,
+  "arc": 48.6,
+  "hellaswag": 74.4,
+  "dbar": -1.2000000000000002,
+  "akl": 0.05421803666215135,
+  "agree": 91.0
+ },
+ "mem-G8-16": {
+  "bits": 37232.0,
+  "family": "uplink only",
+  "mmlu": 47.4,
+  "arc": 49.6,
+  "hellaswag": 74.0,
+  "dbar": -0.6333333333333333,
+  "akl": 0.006218207647505328,
+  "agree": 96.73333333333333
+ },
+ "mem-G8-8": {
+  "bits": 25136.0,
+  "family": "group int (memoryless)",
+  "mmlu": 48.699999999999996,
+  "arc": 50.2,
+  "hellaswag": 73.8,
+  "dbar": -0.0666666666666667,
+  "akl": 0.013200490475566068,
+  "agree": 95.60000000000001
+ },
+ "mem-H-a18k": {
+  "bits": 13712.0,
+  "family": "memoryless + allocation",
+  "mmlu": 46.2,
+  "arc": 49.0,
+  "hellaswag": 73.6,
+  "dbar": -1.3666666666666665,
+  "akl": 0.1203148624563488,
+  "agree": 86.8
+ },
+ "mem-H-a20k": {
+  "bits": 15152.0,
+  "family": "memoryless + allocation",
+  "mmlu": 47.0,
+  "arc": 50.8,
+  "hellaswag": 74.0,
+  "dbar": -0.3666666666666667,
+  "akl": 0.060953720948929035,
+  "agree": 91.39999999999999
+ },
+ "mem-H-a22k": {
+  "bits": 16688.0,
+  "family": "memoryless + allocation",
+  "mmlu": 46.300000000000004,
+  "arc": 50.0,
+  "hellaswag": 73.6,
+  "dbar": -1.0,
+  "akl": 0.039075281706901284,
+  "agree": 92.7
+ },
+ "mem-H-a24k": {
+  "bits": 18176.0,
+  "family": "memoryless + allocation",
+  "mmlu": 47.099999999999994,
+  "arc": 49.2,
+  "hellaswag": 73.4,
+  "dbar": -1.0666666666666667,
+  "akl": 0.029209083371245472,
+  "agree": 93.46666666666665
+ },
+ "mem-H-a26k": {
+  "bits": 19664.0,
+  "family": "memoryless + allocation",
+  "mmlu": 48.0,
+  "arc": 50.8,
+  "hellaswag": 73.4,
+  "dbar": -0.2333333333333333,
+  "akl": 0.0162080536326994,
+  "agree": 94.8
+ },
+ "mem-H4-4": {
+  "bits": 12848.0,
+  "family": "memoryless + rotation, uniform",
+  "mmlu": 46.400000000000006,
+  "arc": 46.6,
+  "hellaswag": 71.8,
+  "dbar": -2.6999999999999997,
+  "akl": 0.29143594695022884,
+  "agree": 80.43333333333334
+ },
+ "mem-H4-5": {
+  "bits": 14384.0,
+  "family": "memoryless + rotation, uniform",
+  "mmlu": 45.7,
+  "arc": 48.4,
+  "hellaswag": 72.8,
+  "dbar": -2.0,
+  "akl": 0.14415505062568798,
+  "agree": 85.10000000000001
+ },
+ "mem-H5-5": {
+  "bits": 15920.0,
+  "family": "memoryless + rotation, uniform",
+  "mmlu": 46.6,
+  "arc": 47.8,
+  "hellaswag": 73.2,
+  "dbar": -1.7666666666666666,
+  "akl": 0.06755896779770594,
+  "agree": 90.53333333333335
+ },
+ "mem-H5-6": {
+  "bits": 17456.0,
+  "family": "memoryless + rotation, uniform",
+  "mmlu": 48.0,
+  "arc": 50.0,
+  "hellaswag": 74.4,
+  "dbar": -0.16666666666666666,
+  "akl": 0.04255055249030657,
+  "agree": 92.43333333333334
+ },
+ "mem-H6-6": {
+  "bits": 18992.0,
+  "family": "memoryless + rotation, uniform",
+  "mmlu": 47.199999999999996,
+  "arc": 51.0,
+  "hellaswag": 74.4,
+  "dbar": -0.09999999999999999,
+  "akl": 0.02234451300257137,
+  "agree": 94.8
+ },
+ "mem-P-a12k": {
+  "bits": 9152.0,
+  "family": "memoryless + prediction + allocation",
+  "mmlu": 37.0,
+  "arc": 38.6,
+  "hellaswag": 59.0,
+  "dbar": -12.766666666666666,
+  "akl": 1.0341231120767314,
+  "agree": 61.099999999999994
+ },
+ "mem-P-a12k-ef": {
+  "bits": 9152.0,
+  "family": "memoryless + prediction + allocation + feedback",
+  "mmlu": 36.1,
+  "arc": 38.4,
+  "hellaswag": 65.4,
+  "dbar": -11.0,
+  "akl": 0.7629170967713045,
+  "agree": 64.83333333333333
+ },
+ "mem-P-a14k": {
+  "bits": 10688.0,
+  "family": "memoryless + prediction + allocation",
+  "mmlu": 41.8,
+  "arc": 45.800000000000004,
+  "hellaswag": 70.6,
+  "dbar": -4.8999999999999995,
+  "akl": 0.4109920665048878,
+  "agree": 75.63333333333333
+ },
+ "mem-P-a14k-ef": {
+  "bits": 10688.0,
+  "family": "memoryless + prediction + allocation + feedback",
+  "mmlu": 41.3,
+  "arc": 46.800000000000004,
+  "hellaswag": 70.0,
+  "dbar": -4.933333333333333,
+  "akl": 0.41149961035736765,
+  "agree": 76.36666666666667
+ },
+ "mem-P-a16k": {
+  "bits": 12176.0,
+  "family": "memoryless + prediction + allocation",
+  "mmlu": 46.1,
+  "arc": 46.0,
+  "hellaswag": 71.2,
+  "dbar": -3.1999999999999997,
+  "akl": 0.2008734986621119,
+  "agree": 82.4
+ },
+ "mem-P-a16k-ef": {
+  "bits": 12176.0,
+  "family": "memoryless + prediction + allocation + feedback",
+  "mmlu": 45.5,
+  "arc": 50.0,
+  "hellaswag": 73.2,
+  "dbar": -1.4000000000000001,
+  "akl": 0.12881312034788425,
+  "agree": 85.2
+ },
+ "mem-P-a18k": {
+  "bits": 13664.0,
+  "family": "memoryless + prediction + allocation",
+  "mmlu": 46.2,
+  "arc": 50.2,
+  "hellaswag": 72.6,
+  "dbar": -1.3,
+  "akl": 0.11421290960517132,
+  "agree": 87.33333333333333
+ },
+ "mem-P-a18k-ef": {
+  "bits": 13664.0,
+  "family": "memoryless + prediction + allocation + feedback",
+  "mmlu": 47.4,
+  "arc": 48.8,
+  "hellaswag": 73.4,
+  "dbar": -1.0999999999999999,
+  "akl": 0.08804438638891071,
+  "agree": 88.13333333333333
+ },
+ "mem-P-a20k": {
+  "bits": 15152.0,
+  "family": "memoryless + prediction + allocation",
+  "mmlu": 46.800000000000004,
+  "arc": 49.6,
+  "hellaswag": 74.0,
+  "dbar": -0.8333333333333334,
+  "akl": 0.053240667489791706,
+  "agree": 91.26666666666667
+ },
+ "mem-P-a20k-ef": {
+  "bits": 15152.0,
+  "family": "memoryless + prediction + allocation + feedback",
+  "mmlu": 47.0,
+  "arc": 51.4,
+  "hellaswag": 74.0,
+  "dbar": -0.1666666666666667,
+  "akl": 0.03905085882147893,
+  "agree": 93.2
+ },
+ "mem-P-a22k": {
+  "bits": 16688.0,
+  "family": "memoryless + prediction + allocation",
+  "mmlu": 47.5,
+  "arc": 47.8,
+  "hellaswag": 74.2,
+  "dbar": -1.1333333333333333,
+  "akl": 0.03607006681485338,
+  "agree": 93.63333333333334
+ },
+ "mem-P-a22k-ef": {
+  "bits": 16688.0,
+  "family": "memoryless + prediction + allocation + feedback",
+  "mmlu": 46.7,
+  "arc": 48.6,
+  "hellaswag": 74.0,
+  "dbar": -1.2,
+  "akl": 0.027133736789217138,
+  "agree": 94.46666666666665
+ },
+ "mir-G3-5": {
+  "bits": 12672.5,
+  "family": "mirror, group int",
+  "mmlu": 43.0,
+  "arc": 44.2,
+  "hellaswag": 70.39999999999999,
+  "dbar": -5.1000000000000005,
+  "akl": 0.510631682053991,
+  "agree": 73.1
+ },
+ "mir-G4-4": {
+  "bits": 12672.5,
+  "family": "mirror, group int",
+  "mmlu": 46.7,
+  "arc": 47.8,
+  "hellaswag": 71.6,
+  "dbar": -2.2666666666666666,
+  "akl": 0.3359131951449119,
+  "agree": 78.46666666666665
+ },
+ "mir-G4-5": {
+  "bits": 14208.5,
+  "family": "mirror, group int",
+  "mmlu": 49.3,
+  "arc": 46.2,
+  "hellaswag": 73.0,
+  "dbar": -1.4666666666666668,
+  "akl": 0.21768081122618918,
+  "agree": 82.96666666666667
+ },
+ "mir-G4-8": {
+  "bits": 18816.5,
+  "family": "mirror, group int",
+  "mmlu": 48.0,
+  "arc": 47.599999999999994,
+  "hellaswag": 74.0,
+  "dbar": -1.1,
+  "akl": 0.13666410281765676,
+  "agree": 85.10000000000001
+ },
+ "mir-G5-5": {
+  "bits": 15744.5,
+  "family": "mirror, group int",
+  "mmlu": 47.8,
+  "arc": 47.599999999999994,
+  "hellaswag": 74.8,
+  "dbar": -0.8999999999999999,
+  "akl": 0.1149348972034297,
+  "agree": 87.73333333333333
+ },
+ "mir-G5-6": {
+  "bits": 17280.5,
+  "family": "mirror, group int",
+  "mmlu": 47.5,
+  "arc": 51.2,
+  "hellaswag": 74.8,
+  "dbar": 0.20000000000000004,
+  "akl": 0.07468374173441392,
+  "agree": 90.3
+ },
+ "mir-G6-6": {
+  "bits": 18816.5,
+  "family": "mirror, group int",
+  "mmlu": 47.699999999999996,
+  "arc": 50.4,
+  "hellaswag": 73.8,
+  "dbar": -0.3333333333333333,
+  "akl": 0.03830948508489867,
+  "agree": 92.8
+ },
+ "mir-H-a16k": {
+  "bits": 12000.5,
+  "family": "mirror + allocation",
+  "mmlu": 45.1,
+  "arc": 50.6,
+  "hellaswag": 72.2,
+  "dbar": -1.6666666666666667,
+  "akl": 0.16351151225687513,
+  "agree": 84.10000000000001
+ },
+ "mir-H-a18k": {
+  "bits": 13488.5,
+  "family": "mirror + allocation",
+  "mmlu": 46.2,
+  "arc": 47.8,
+  "hellaswag": 74.6,
+  "dbar": -1.4333333333333333,
+  "akl": 0.08752684708165052,
+  "agree": 88.53333333333332
+ },
+ "mir-H-a20k": {
+  "bits": 14976.5,
+  "family": "mirror + allocation",
+  "mmlu": 45.9,
+  "arc": 50.8,
+  "hellaswag": 74.4,
+  "dbar": -0.6,
+  "akl": 0.051458913903337726,
+  "agree": 91.26666666666667
+ },
+ "mir-H-a22k": {
+  "bits": 16512.5,
+  "family": "mirror + allocation",
+  "mmlu": 47.0,
+  "arc": 51.2,
+  "hellaswag": 74.2,
+  "dbar": -0.1666666666666667,
+  "akl": 0.03403326033139572,
+  "agree": 93.0
+ },
+ "mir-H-a24k": {
+  "bits": 18000.5,
+  "family": "mirror + allocation",
+  "mmlu": 46.7,
+  "arc": 49.8,
+  "hellaswag": 73.8,
+  "dbar": -0.8666666666666666,
+  "akl": 0.020326331463960345,
+  "agree": 94.26666666666667
+ },
+ "mir-H3-5": {
+  "bits": 12672.5,
+  "family": "mirror + rotation, uniform",
+  "mmlu": 44.5,
+  "arc": 45.2,
+  "hellaswag": 71.2,
+  "dbar": -4.0,
+  "akl": 0.23608177680728296,
+  "agree": 80.96666666666665
+ },
+ "mir-H4-4": {
+  "bits": 12672.5,
+  "family": "mirror + rotation, uniform",
+  "mmlu": 47.4,
+  "arc": 43.8,
+  "hellaswag": 72.6,
+  "dbar": -3.0333333333333337,
+  "akl": 0.2244645341137701,
+  "agree": 80.53333333333335
+ },
+ "mir-H4-5": {
+  "bits": 14208.5,
+  "family": "mirror + rotation, uniform",
+  "mmlu": 48.0,
+  "arc": 50.0,
+  "hellaswag": 74.6,
+  "dbar": -0.10000000000000002,
+  "akl": 0.0873665818872414,
+  "agree": 89.10000000000001
+ },
+ "mir-H5-5": {
+  "bits": 15744.5,
+  "family": "mirror + rotation, uniform",
+  "mmlu": 47.3,
+  "arc": 50.6,
+  "hellaswag": 74.0,
+  "dbar": -0.3333333333333333,
+  "akl": 0.05677428906515009,
+  "agree": 90.83333333333333
+ },
+ "mir-H5-6": {
+  "bits": 17280.5,
+  "family": "mirror + rotation, uniform",
+  "mmlu": 47.3,
+  "arc": 50.8,
+  "hellaswag": 74.0,
+  "dbar": -0.26666666666666666,
+  "akl": 0.030817892849003534,
+  "agree": 93.86666666666667
+ },
+ "mir-P-a10k": {
+  "bits": 7488.5,
+  "family": "TokDelta without feedback",
+  "mmlu": 35.6,
+  "arc": 36.6,
+  "hellaswag": 55.800000000000004,
+  "dbar": -14.966666666666669,
+  "akl": 0.9920822077381578,
+  "agree": 61.400000000000006
+ },
+ "mir-P-a10k-ef": {
+  "bits": 7488.5,
+  "family": "TokDelta",
+  "mmlu": 39.2,
+  "arc": 41.6,
+  "hellaswag": 64.2,
+  "dbar": -9.299999999999999,
+  "akl": 0.5774942862239059,
+  "agree": 68.06666666666666
+ },
+ "mir-P-a12k": {
+  "bits": 8976.5,
+  "family": "TokDelta without feedback",
+  "mmlu": 45.2,
+  "arc": 45.2,
+  "hellaswag": 69.8,
+  "dbar": -4.233333333333333,
+  "akl": 0.33716944760259376,
+  "agree": 78.13333333333334
+ },
+ "mir-P-a12k-ef": {
+  "bits": 8976.5,
+  "family": "TokDelta",
+  "mmlu": 44.2,
+  "arc": 49.2,
+  "hellaswag": 71.2,
+  "dbar": -2.766666666666667,
+  "akl": 0.2381330465293887,
+  "agree": 80.89999999999999
+ },
+ "mir-P-a14k": {
+  "bits": 10512.5,
+  "family": "TokDelta without feedback",
+  "mmlu": 47.0,
+  "arc": 48.199999999999996,
+  "hellaswag": 73.6,
+  "dbar": -1.3666666666666665,
+  "akl": 0.1556263489773446,
+  "agree": 85.39999999999999
+ },
+ "mir-P-a14k-ef": {
+  "bits": 10512.5,
+  "family": "TokDelta",
+  "mmlu": 47.699999999999996,
+  "arc": 50.0,
+  "hellaswag": 73.2,
+  "dbar": -0.6666666666666666,
+  "akl": 0.09016295785447198,
+  "agree": 88.36666666666667
+ },
+ "mir-P-a16k": {
+  "bits": 12000.5,
+  "family": "TokDelta without feedback",
+  "mmlu": 46.7,
+  "arc": 48.199999999999996,
+  "hellaswag": 73.8,
+  "dbar": -1.4000000000000001,
+  "akl": 0.07338961579782526,
+  "agree": 91.06666666666666
+ },
+ "mir-P-a16k-ef": {
+  "bits": 12000.5,
+  "family": "TokDelta",
+  "mmlu": 48.3,
+  "arc": 50.0,
+  "hellaswag": 73.4,
+  "dbar": -0.39999999999999997,
+  "akl": 0.043959527678609285,
+  "agree": 91.73333333333333
+ },
+ "mir-P-a18k": {
+  "bits": 13488.5,
+  "family": "TokDelta without feedback",
+  "mmlu": 46.6,
+  "arc": 47.8,
+  "hellaswag": 73.6,
+  "dbar": -1.6333333333333335,
+  "akl": 0.0450703006106992,
+  "agree": 92.5
+ },
+ "mir-P-a18k-ef": {
+  "bits": 13488.5,
+  "family": "TokDelta",
+  "mmlu": 47.699999999999996,
+  "arc": 49.2,
+  "hellaswag": 74.2,
+  "dbar": -0.6,
+  "akl": 0.02598900197711138,
+  "agree": 94.2
+ },
+ "mir-P-a8k": {
+  "bits": 6528.5,
+  "family": "TokDelta without feedback",
+  "mmlu": 23.3,
+  "arc": 26.400000000000002,
+  "hellaswag": 34.4,
+  "dbar": -29.600000000000005,
+  "akl": 3.2916447528104666,
+  "agree": 39.5
+ },
+ "mir-P-a8k-ef": {
+  "bits": 6528.5,
+  "family": "TokDelta",
+  "mmlu": 27.800000000000004,
+  "arc": 25.4,
+  "hellaswag": 33.2,
+  "dbar": -28.833333333333332,
+  "akl": 3.516498940651477,
+  "agree": 38.300000000000004
+ },
+ "ref": {
+  "bits": 49152,
+  "family": "fp16",
+  "mmlu": 48.1,
+  "arc": 50.2,
+  "hellaswag": 74.6,
+  "dbar": 0.0,
+  "akl": 0.0,
+  "agree": 100.0
+ }
+}
